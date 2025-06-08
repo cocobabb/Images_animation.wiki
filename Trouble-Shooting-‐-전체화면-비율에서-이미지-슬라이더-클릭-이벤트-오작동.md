@@ -1,8 +1,8 @@
 
 
 # 문제
+![image](https://github.com/user-attachments/assets/a804c550-d9f1-4fff-a3ca-f05643aa33c4)
 
-![image](https://github.com/user-attachments/assets/43bf2291-aa6b-444e-80fc-dc21cd8e3222)
 
 
 # 해결
