@@ -9,4 +9,4 @@
 
 ***
 # Trouble shooting
-[전체 화면 비율에서 이미지 슬라이더 클릭 이벤트 오작동](https://github.com/cocobabb/Images_animation/wiki/Trouble-Shooting-%E2%80%90-%EC%A0%84%EC%B2%B4%ED%99%94%EB%A9%B4-%EB%B9%84%EC%9C%A8%EC%97%90%EC%84%9C-%EC%9D%B4%EB%AF%B8%EC%A7%80-%EC%8A%AC%EB%9D%BC%EC%9D%B4%EB%8D%94-%ED%81%B4%EB%A6%AD-%EC%9D%B4%EB%B2%A4%ED%8A%B8-%EC%98%A4%EC%9E%91%EB%8F%99)
+- [전체 화면 비율에서 이미지 슬라이더 클릭 이벤트 오작동](https://github.com/cocobabb/Images_animation/wiki/Trouble-Shooting-%E2%80%90-%EC%A0%84%EC%B2%B4-%ED%99%94%EB%A9%B4-%EB%B9%84%EC%9C%A8%EC%97%90%EC%84%9C-%EC%9D%B4%EB%AF%B8%EC%A7%80-%EC%8A%AC%EB%9D%BC%EC%9D%B4%EB%8D%94-%ED%81%B4%EB%A6%AD-%EC%9D%B4%EB%B2%A4%ED%8A%B8-%EC%98%A4%EC%9E%91%EB%8F%99)
