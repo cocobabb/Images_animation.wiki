@@ -2,7 +2,7 @@
 
 # 문제
 ![image](https://github.com/user-attachments/assets/a804c550-d9f1-4fff-a3ca-f05643aa33c4)
-
+전체화면 비율에서 위에서 부터 이미지 
 
 
 # 해결
