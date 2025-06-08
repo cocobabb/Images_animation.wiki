@@ -1,6 +1,11 @@
 
 
 # 문제
+
+https://github.com/user-attachments/assets/ddc1a79c-c721-47a4-93cd-2791f7872509
+전체화면 비율에서는 왼쪽을 눌러도 다음 이미지를 보여주고 있다.
+
+
 ![image](https://github.com/user-attachments/assets/a804c550-d9f1-4fff-a3ca-f05643aa33c4)
 전체 화면 비율에서 오른쪽 두번 왼쪽 두번 클릭하여 이미지 슬라이더 박스의 좌표 정보, MouseEvent.clientX, 이미지 슬라이더 박스의 넓이의 중간값을 찍어본 것이다.  
 전체 화면 비율보다 작은 비율의 viewPort에서는 박스 넓이의 중간값 기준으로 오른쪽은 더 크고 왼쪽은 작게 찍히던 마우스 좌표값이 전체화면 비율에서는 이상하게 찍히고 있는 것을 발견했다.
