@@ -2,7 +2,8 @@
 
 # 문제
 
-https://github.com/user-attachments/assets/ddc1a79c-c721-47a4-93cd-2791f7872509
+![video](https://github.com/user-attachments/assets/ddc1a79c-c721-47a4-93cd-2791f7872509)
+
 전체화면 비율에서는 왼쪽을 눌러도 다음 이미지를 보여주고 있다.
 
 
