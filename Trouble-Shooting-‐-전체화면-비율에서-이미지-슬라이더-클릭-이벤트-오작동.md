@@ -1,12 +1,14 @@
 
 
+# 문제
+
+![image](https://github.com/user-attachments/assets/43bf2291-aa6b-444e-80fc-dc21cd8e3222)
 
 
 # 해결
-
-## element.getBoundingClientReact
 ![image](https://github.com/user-attachments/assets/dccb0800-d896-45cc-b962-4555578428ee)
-
+element.getBoundingClientReact 와 MouseEvent.clientX 는 좌표가 viewPort 기준 좌측 최상단을 기준으로 표시된다.
+그래서 이미지 넓이의 절반을 기준으로 왼쪽과 오른쪽을 구분하기 위해서는 clientX좌표값에 이미지 좌표값을 더해서 clientX 좌표값의 기준이 viewPort 기준이 아닌 이미지 기준으로 찍히도록 설정해야 사이드 이펙트가 발생 안한다.
 
 
 
