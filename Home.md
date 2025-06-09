@@ -6,7 +6,7 @@
 * 이미지의 오른쪽 클릭 시 다음 이미지로 이동
 * 이미지의 왼쪽 클릭 시 이전 이미지로 이동
 
-[Scroll animation + 반응형](https://github.com/cocobabb/Images_animation/wiki/scroll-animation%EA%B3%BC-%EB%B0%98%EC%9D%91%ED%98%95)
+[Scroll animation + 반응형](https://github.com/cocobabb/Images_animation/wiki/Scroll-animation%EA%B3%BC-%EB%B0%98%EC%9D%91%ED%98%95)
 * scroll 하는 것에 따라 animation
 * 모바일과 데스크탑에서의 구조 변화(반응형)
 
